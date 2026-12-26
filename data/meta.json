@@ -1,0 +1,172 @@
+{
+  "builtAt": "2026-12-18T13:41:32.334Z",
+  "source": "docyx/pc-part-dataset (MIT)",
+  "categories": {
+    "cpu": {
+      "count": 119,
+      "enriched": 0,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "0%",
+        "popularity": "100%",
+        "category": "100%",
+        "socket": "100%",
+        "cores": "100%",
+        "baseClock": "100%",
+        "boostClock": "97%",
+        "tdp": "100%",
+        "arch": "100%",
+        "igpu": "100%",
+        "memoryTypes": "100%"
+      }
+    },
+    "cooler": {
+      "count": 200,
+      "enriched": 178,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "95%",
+        "popularity": "100%",
+        "category": "100%",
+        "kind": "100%",
+        "radiatorMm": "48%",
+        "heightMm": "52%",
+        "sockets": "83%"
+      }
+    },
+    "motherboard": {
+      "count": 400,
+      "enriched": 347,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "100%",
+        "popularity": "100%",
+        "category": "100%",
+        "socket": "100%",
+        "chipset": "100%",
+        "form": "100%",
+        "memoryType": "98%",
+        "memorySlots": "100%",
+        "maxMemoryGb": "100%",
+        "m2Slots": "85%",
+        "pcieX16Slots": "81%",
+        "pcieSlots": "85%",
+        "sataPorts": "65%"
+      }
+    },
+    "memory": {
+      "count": 250,
+      "enriched": 0,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "98%",
+        "popularity": "100%",
+        "category": "100%",
+        "type": "100%",
+        "speed": "100%",
+        "modules": "100%",
+        "moduleGb": "100%",
+        "totalGb": "100%",
+        "casLatency": "100%"
+      }
+    },
+    "storage": {
+      "count": 200,
+      "enriched": 0,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "0%",
+        "popularity": "100%",
+        "category": "100%",
+        "kind": "100%",
+        "capacityGb": "100%",
+        "form": "100%",
+        "iface": "100%"
+      }
+    },
+    "gpu": {
+      "count": 284,
+      "enriched": 162,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "100%",
+        "popularity": "100%",
+        "category": "100%",
+        "chipset": "100%",
+        "vramGb": "100%",
+        "lengthMm": "100%",
+        "tbp": "100%",
+        "slotWidth": "48%",
+        "power": "44%"
+      }
+    },
+    "psu": {
+      "count": 200,
+      "enriched": 188,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "88%",
+        "popularity": "100%",
+        "category": "100%",
+        "form": "100%",
+        "wattage": "100%",
+        "efficiency": "95%",
+        "modular": "100%",
+        "pcie8": "31%",
+        "pcie16": "31%",
+        "lengthMm": "91%"
+      }
+    },
+    "case": {
+      "count": 300,
+      "enriched": 248,
+      "coverage": {
+        "id": "100%",
+        "name": "100%",
+        "brand": "100%",
+        "mpn": "0%",
+        "color": "99%",
+        "popularity": "100%",
+        "category": "100%",
+        "type": "100%",
+        "boardForms": "100%",
+        "psuForms": "94%",
+        "maxGpuMm": "83%",
+        "maxCoolerMm": "71%",
+        "maxRadiatorMm": "0%",
+        "maxPsuMm": "38%",
+        "bays35": "82%",
+        "bays25": "81%",
+        "expansionSlots": "81%",
+        "sizeMm": "68%",
+        "sidePanel": "89%"
+      }
+    }
+  },
+  "availability": {
+    "checked": 1952,
+    "matched": 857,
+    "mergedAt": "2026-12-26T21:32:42.495Z"
+  }
+}
